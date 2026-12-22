@@ -1,0 +1,53 @@
+{
+  "name": "agh-prompt-coach",
+  "version": "0.4.29",
+  "description": "Prompt Coach — prompt method library, deterministic draft analysis, source-preserving rewrite checks and a revision-guarded personal snippet library.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "guidance",
+    "skills",
+    "methods.json",
+    "bundles.json",
+    "sources.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=24.10"
+  },
+  "keywords": [
+    "agh-plugin",
+    "prompt-engineering",
+    "prompt-editor",
+    "method-cards",
+    "rewrite-check"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-prompt-coach/main",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Prompt Coach",
+          "summary": "90 prompt-engineering method cards, local draft analysis and source-preserving rewrite checks.",
+          "description": "Searches the bundled 90-card method catalog, projects intent and coverage for a prompt draft, previews curated method bundles, verifies a rewritten prompt against the original requirements before adoption, and keeps a revision-guarded personal snippet library in the workspace."
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
